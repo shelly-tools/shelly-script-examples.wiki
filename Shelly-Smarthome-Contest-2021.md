@@ -84,3 +84,15 @@ function restartRelay() {
 startMonitor();
 
 ```
+
+### Editing Variables
+The above script has got 3 configurable variables.. You'll find them between the `// CONFIG START` and `// CONFIG END` block. Please check the above comments and change it to fit your own needs. 
+
+**Attention:** Be careful with the URL. the URL should point to a website with just a few bytes of content. I've used a github gist for testing but it's recommended to point to another URL just because my gist could be deleted somewhere in the future.
+
+Then Click the "Save and Run" button.
+
+![Save and run](images/copy_content.png)
+
+
+
