@@ -20,3 +20,9 @@ We need to setup an auto-on timer first. That ensures the router is always power
 In my setup I use a 2 seconds timer:
 
 ![Auto-On timer](images/auto_on_timer.png)
+
+### Add the script
+
+Next click on the <script> button, then click "add Script"
+
+![Add Script](images/add_script.png)
