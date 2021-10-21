@@ -1,4 +1,5 @@
 # Shelly powered internet-connection monitor
+by Thorsten Eurich
 
 The idea behind this project is to monitor a router's internet connection and restart the router if the connection fails for a defined period of time. 
 
@@ -94,5 +95,10 @@ Then Click the "Save and Run" button.
 
 ![Save and run](images/copy_content.png)
 
+### Enable the script
 
+As soon as you've saved and run the script go back to the scripts overview and enable your script. This is important because the script will automatically start, even if the Shelly is rebooted or in case of a temporary power failure.
 
+![Enable Script](images/enable_script.png)
+
+That's it. Enyoy and have fun :smiley: 
