@@ -15,8 +15,9 @@ Let's take a **new Shelly Gen2 Device** with its powerful scripting engine and m
 * Router connected to the Shelly's Output.
 * a Website with just a few bytes of content which we can monitor.
 
+First of all we need to wire the Shelly behind the outlet where the router is connected to. Then join the Shelly to the routers Wifi. Once you're connected to the Wifi go to the local HTTP interface of the Shelly, e.g. `http://<shelly-ip>` (These steps are well documented in the manual, therefore I won't go into details)
+
 ## Setup
-First of all we need to wire the Shelly behind the outlet where the router is connected to. Then join the Shelly to the routers Wifi. Once you're connected to the Wifi go to the local HTTP interface of the Shelly, e.g. `http://<shelly-ip>`
 
 We need to setup an auto-on timer first. That ensures the router is always powered on and if we shutdown the relay with our script it automatically turns on again.
 
