@@ -4,7 +4,9 @@ by Thorsten Eurich
 ## The idea:
 The idea behind this project is to monitor a router's internet connection and restart the router if the connection fails for a defined period of time. 
 
-Some routers can't properly re-connect to the internet when their connection gets lost. If the router is on a remote place (e.g. a holiday house) it's not possible to restart the router manually. So let's take the a new Shelly Gen2 Device with its powerful scripting engine and monitor the internet connection. We can do this with a small script which fetches an URL somewhere in the internet. If that URL isn't reachable we turn off the relay for a short time, so the connected router will restart.
+Some routers can't properly re-connect to the internet when their connection gets lost. If the router is on a remote place (e.g. a holiday house) it's not possible to restart the router manually. 
+
+Let's take the a new Shelly Gen2 Device with its powerful scripting engine and monitor the internet connection. We can do this with a small script which fetches an URL somewhere in the internet. If that URL isn't reachable we turn off the relay for a short time, so the connected router will restart.
 
 ## What's needed?
 * A Shelly Gen2 device such as the new **Shelly Plus 1**.
